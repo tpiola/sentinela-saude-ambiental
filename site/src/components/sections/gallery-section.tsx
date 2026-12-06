@@ -109,7 +109,7 @@ export function GallerySection() {
                         )}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-[#25D366] px-4 py-2 text-sm font-bold text-white"
+                        className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-[#25D366] px-4 py-2 text-sm font-bold text-[#0B2E1B]"
                       >
                         Solicitar avaliação
                       </a>

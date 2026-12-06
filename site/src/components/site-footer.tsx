@@ -90,7 +90,7 @@ export function SiteFooter() {
                   {BRAND.email}
                 </a>
               </li>
-              <li className="text-sm leading-6 text-white/40">{BRAND.addressFull}</li>
+              <li className="text-sm leading-6 text-white/65">{BRAND.addressFull}</li>
               <li>
                 <a
                   href={mapsDirectionsUrl()}
@@ -130,10 +130,10 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-10 flex flex-col items-center gap-3 border-t border-white/10 pt-6 text-center md:flex-row md:justify-between">
-          <p className="text-xs text-white/40">
+          <p className="text-xs text-white/65">
             © {year} {BRAND.name}. CNPJ: {BRAND.cnpj}
           </p>
-          <p className="text-xs text-white/40">
+          <p className="text-xs text-white/65">
             Criado por{" "}
             <a
               href="https://reidasvendas.com.br"
